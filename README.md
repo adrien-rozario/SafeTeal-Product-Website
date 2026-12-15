@@ -1,5 +1,5 @@
 # SafeTeal Product Website 📌
-<u>https://adrienthefragrance.github.io/SafeTeal-Product-Website/</u>
+<u>https://adrien-rozario.github.io/SafeTeal-Product-Website/</u>
 
 ### Website Preview
 <p align="center"> 
